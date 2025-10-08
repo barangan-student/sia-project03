@@ -1,0 +1,4 @@
+.gemini
+*_import.sql
+__pycache__/
+search_faith.py
